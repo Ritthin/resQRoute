@@ -1,47 +1,74 @@
-# Campus SOS (prototype)
+# 🚨 ResQRoute
+### Campus Emergency Response & Alert Management Platform
 
-A small prototype of a campus emergency alert flow. A student sends an SOS from the **Student phone** view, and a responder acknowledges and resolves it from the **Responder desk** view.
+**ResQRoute** is a web-based campus emergency response platform designed to streamline emergency reporting and improve communication between students and campus responders. It provides a dedicated SOS interface for students and an alert management dashboard for responders.
 
-**Live demo:** https://campus-sos-prototype-1.vercel.app/
+---
 
-## How it works
+## 📌 Overview
 
-- **Student phone**: pick the type of emergency, your location, add an optional note, and press **SEND SOS**. You then see the live status of your alert (Sent, Acknowledged, Resolved).
-- **Responder desk**: every alert appears with its time, type, location and note. Responders can **Acknowledge** and **Resolve** alerts. A badge on the tab shows how many alerts are still open.
-- Everything runs in the browser page. Alerts are kept in `localStorage`, and two tabs of the same browser stay in sync.
-- In the full build, alerts would be stored in Firebase so students' phones and responders' desks update across devices.
+In campus environments, reporting emergencies and coordinating responses can be challenging when communication is fragmented. ResQRoute aims to simplify this process by providing a centralized interface where students can submit emergency alerts and responders can monitor, acknowledge, and resolve reported incidents.
 
-## Project structure
+## 🎯 Core Features
 
-```
-campus-sos-prototype/
-├── index.html
-├── css/style.css
-├── js/app.js
-├── vercel.json
-├── .gitignore
-└── README.md
-```
+### 👨‍🎓 Student Interface
+- **SOS Alert Submission** – Submit emergency alerts through a simple interface.
+- **Emergency Classification** – Select the relevant emergency category.
+- **Location Input** – Specify the location associated with an alert.
+- **Additional Information** – Include an optional note to provide further context.
+- **Alert Status Visibility** – Track whether an alert is sent, acknowledged, or resolved.
 
-No build step and no dependencies. It is plain HTML, CSS and JavaScript.
+### 🛡️ Responder Dashboard
+- **Alert Monitoring** – View submitted emergency alerts in a dedicated dashboard.
+- **Alert Details** – Review emergency type, location, submission time, and additional notes.
+- **Acknowledge Alerts** – Update alerts to indicate that they have been acknowledged.
+- **Resolve Incidents** – Mark alerts as resolved once handled.
+- **Open Alert Tracking** – Monitor unresolved alerts through dashboard indicators.
 
-## Run locally
+## ⚙️ How ResQRoute Works
 
-Open `index.html` in a browser, or serve the folder:
+1. **Report:** A student opens the SOS interface and selects an emergency category.
+2. **Submit:** The student enters the location, adds an optional note, and submits the alert.
+3. **Monitor:** The responder accesses the dashboard to view the submitted alert.
+4. **Acknowledge:** The responder updates the alert status to acknowledged.
+5. **Resolve:** Once addressed, the responder marks the incident as resolved.
 
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
+## 🛠️ Technology Stack
 
-## Deploy
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive interface |
+| JavaScript | Application functionality |
+| Local Storage | Browser-based alert persistence |
 
-**Vercel:** import the GitHub repo at https://vercel.com/new, keep the defaults (Framework: Other, no build command, output directory is the root), and click Deploy.
+## 🌐 Live Application
 
-**GitHub Pages:** in the repo go to Settings, Pages, choose the `main` branch and the `/ (root)` folder.
+Explore the deployed prototype:
 
-## Next steps
+**[Launch ResQRoute →](https://campus-sos-prototype-1.vercel.app/)**
 
-- Replace `localStorage` with Firebase Firestore so alerts sync across devices.
-- Add student login and real location sharing.
-- Push notifications for responders.
+## 📸 Application Preview
+
+Screenshots of the Student SOS interface and Responder Dashboard will be added here to demonstrate the application's user experience.
+
+## 🚀 Future Development
+
+The following enhancements are planned to extend the prototype:
+
+- **Cloud Integration:** Firebase Firestore for cross-device alert synchronization.
+- **Authentication:** Secure student and responder login.
+- **Location Services:** Automated location sharing for emergency reports.
+- **Push Notifications:** Notify responders when new alerts are submitted.
+- **Scalable Architecture:** Support multiple users and campus-wide deployment.
+
+## 📂 Project Information
+
+**Project Name:** ResQRoute  
+**Project Type:** Campus Emergency Response Web Application  
+**Current Version:** Prototype  
+**Deployment:** Vercel
+
+---
+
+*Built to explore how web technology can support faster campus emergency reporting and more organized incident management.*
