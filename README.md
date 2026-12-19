@@ -50,7 +50,10 @@ Explore the deployed prototype:
 
 ## 📸 Application Preview
 
-Screenshots of the Student SOS interface and Responder Dashboard will be added here to demonstrate the application's user experience.
+The following screenshot showcases the ResQRoute interface, including the student emergency reporting system and responder dashboard.
+
+![ResQRoute Dashboard](screenshots/resqroute-dashboard.png)
+
 
 ## 🚀 Future Development
 
