@@ -52,7 +52,7 @@ Explore the deployed prototype:
 
 The following screenshot showcases the ResQRoute interface, including the student emergency reporting system and responder dashboard.
 
-![ResQRoute Dashboard](screenshots/resqroute-dashboard.png)
+![ResQRoute Dashboard](resqroute-dashboard.png)
 
 
 ## 🚀 Future Development
