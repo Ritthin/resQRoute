@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Campus SOS prototype</title>
+  <meta name="description" content="Campus SOS prototype: send an alert on the student side, answer it on the responder side.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Campus SOS</h1>
+      <p class="lead">Prototype. Send an alert on the student side, then answer it on the responder side. Everything runs in this page.</p>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Choose a view">
+      <button class="tab active" role="tab" id="tab-student" aria-selected="true" aria-controls="panel-student">Student phone</button>
+      <button class="tab" role="tab" id="tab-responder" aria-selected="false" aria-controls="panel-responder">Responder desk <span class="badge" id="open-count" hidden>0</span></button>
+    </div>
+
+    <!-- Student side -->
+    <section id="panel-student" class="panel" role="tabpanel" aria-labelledby="tab-student">
+      <h2>Student phone</h2>
+      <form id="sos-form" class="card" autocomplete="off">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Ritthin" maxlength="40" required>
+
+        <label for="type">What is happening?</label>
+        <select id="type" name="type">
+          <option value="Medical">Medical emergency</option>
+          <option value="Fire">Fire or smoke</option>
+          <option value="Safety">I feel unsafe / harassment</option>
+          <option value="Accident">Accident or injury</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="location">Where are you?</label>
+        <select id="location" name="location">
+          <option>Main gate</option>
+          <option>Library</option>
+          <option>Hostel block A</option>
+          <option>Hostel block B</option>
+          <option>Canteen</option>
+          <option>Sports ground</option>
+          <option>Classroom block</option>
+          <option>Parking area</option>
+        </select>
+
+        <label for="note">Short note (optional)</label>
+        <textarea id="note" name="note" rows="2" maxlength="140" placeholder="Anything the responder should know"></textarea>
+
+        <button type="submit" class="sos">SEND SOS</button>
+      </form>
+
+      <div id="my-status" class="card status" aria-live="polite" hidden></div>
+    </section>
+
+    <!-- Responder side -->
+    <section id="panel-responder" class="panel" role="tabpanel" aria-labelledby="tab-responder" hidden>
+      <h2>Responder desk</h2>
+      <div class="toolbar">
+        <span id="summary" class="muted"></span>
+        <button id="clear" class="ghost" type="button">Clear all</button>
+      </div>
+      <ul id="alerts" class="alerts" aria-live="polite"></ul>
+      <p id="empty" class="muted">No alerts yet. Send one from the Student phone tab.</p>
+    </section>
+
+    <footer>
+      <p class="muted">In the full build, alerts are stored in Firebase so students' phones and the responders' desks update across devices.</p>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
